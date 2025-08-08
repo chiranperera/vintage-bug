@@ -1,0 +1,8 @@
+<svg width="400" height="400" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sample badge 2">
+  <circle cx="200" cy="200" r="190" fill="#000"/>
+  <circle cx="200" cy="200" r="170" fill="#fff"/>
+  <circle cx="200" cy="200" r="150" fill="#f5a8d0"/>
+  <text x="200" y="215" font-family="Georgia, serif" font-size="42" text-anchor="middle" fill="#2a2a2a">ONCE A PICKLE</text>
+</svg>
+
+

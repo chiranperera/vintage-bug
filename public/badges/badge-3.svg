@@ -1,0 +1,8 @@
+<svg width="400" height="400" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sample badge 3">
+  <circle cx="200" cy="200" r="190" fill="#e0e0e0"/>
+  <circle cx="200" cy="200" r="170" fill="#fff"/>
+  <circle cx="200" cy="200" r="150" fill="#8fd1f4"/>
+  <text x="200" y="215" font-family="Georgia, serif" font-size="44" text-anchor="middle" fill="#1b365d">VINTAGE BUG</text>
+</svg>
+
+
